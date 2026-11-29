@@ -1,0 +1,609 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NaijaExplore | Discover Nigeria</title>
+</head>
+
+<body>
+
+    <!-- WEBSITE HEADER -->
+
+    <header>
+
+        <h1>NAIJAEXPLORE</h1>
+
+        <p>Discover the Beauty, Culture and Heritage of Nigeria</p>
+
+        <!-- MAIN NAVIGATION -->
+
+        <nav>
+            <a href="#home">Home</a> |
+            <a href="#about">About Nigeria</a> |
+            <a href="#attractions">Tourist Attractions</a> |
+            <a href="#states">States</a> |
+            <a href="#gallery">Gallery</a> |
+            <a href="#contact">Contact</a> |
+            <a href="#Team members">Team members</a>
+       </nav>
+
+    </header>
+
+    <hr>
+
+    <main>
+
+        <!-- SECTION 1: HOME -->
+
+        <section id="home">
+
+            <h2>Welcome to Nigeria</h2>
+
+            <p>
+                Nigeria shines through the warmth, resilience, and creativity of its people, who bring energy and spirit to every corner of daily life. With over 250 ethnic groups and hundreds of living languages, the country offers a rich tapestry of traditions, colorful festivals, and unforgettable food—from jollof rice and suya to hearty regional soups. Its music, film, art, and tech scenes inspire audiences around the world, while its varied landscapes—from lush rainforests and highlands to bustling cities—reflect a vibrant nation full of heart and possibility.
+            </p>
+
+            <p>
+                NaijaExplore takes you on a journey through Nigeria's
+                most exciting destinations, historical landmarks,
+                festivals and cultural experiences.
+            </p>
+
+            <img src="C:\Users\USER\Documents\Naija Explore for bu-cosc107\Media\Map.png"
+                 alt="Map of Nigeria"
+                 width="500">
+
+            <h3>Explore Nigeria</h3>
+
+            <h4>Tourist Attractions</h4>
+
+            <p>
+                Discover some of the most beautiful and historical
+                places in Nigeria.
+            </p>
+
+            <a href="#attractions">Explore Attractions</a>
+
+            <h4>Nigerian Culture</h4>
+
+            <p>
+                Learn about the traditions, languages, food
+                and lifestyles of Nigerians.
+            </p>
+
+            <a href="#about">Learn More</a>
+
+            <h4>Discover Nigerian States</h4>
+
+            <p>
+                Explore different states and what makes
+                them unique.
+            </p>
+
+            <a href="#states">Explore States</a>
+
+        </section>
+
+        <hr>
+
+        <!-- SECTION 2: ABOUT NIGERIA -->
+
+        <section id="about">
+
+            <h2>About Nigeria</h2>
+
+            <h3>Introduction to Nigeria</h3>
+
+            <p>
+                Nigeria is a country in West Africa. Its capital city
+                is Abuja, and its largest city is Lagos.
+            </p>
+
+            <h3>History of Nigeria</h3>
+
+            <p>
+                Nigeria became independent from British colonial rule
+                on October 1, 1960.
+            </p>
+
+            <h3>Major Ethnic Groups</h3>
+
+            <ul>
+                <li>Hausa</li>
+                <li>Yoruba</li>
+                <li>Igbo</li>
+                <li>Ijaw</li>
+                <li>Kanuri</li>
+                <li>Fulani</li>
+            </ul>
+
+            <h3>Nigerian Languages</h3>
+
+            <p>
+                English is the official language of Nigeria.
+                Hausa, Yoruba and Igbo are among its major
+                indigenous languages.
+            </p>
+
+            <h3>Nigerian Culture</h3>
+
+            <p>
+                Nigeria is famous for its traditional clothing,
+                music, festivals, food, art and cultural celebrations.
+            </p>
+
+            <img src="C:\Users\USER\Documents\Naija Explore for bu-cosc107\Media\igboattire.png" width="400">
+                 <p>Traditional clothing for the igbo's</p>
+                 
+            <img src="C:\Users\USER\Documents\Naija Explore for bu-cosc107\Media\yorubaattire.png" width="400">
+                 <p>Traditional attire for the Yoruba's</p>
+                 
+           <img src="C:\Users\USER\Documents\Naija Explore for bu-cosc107\Media\Hausaattire.png" width="400">
+               <p>Traditional attire for the Hausa's</p>
+               
+
+            <h3 id="food">Popular Nigerian Foods</h3>
+
+            <ol>
+                <li>Jollof Rice
+                <img id="jellof"
+                 src="C:\Users\USER\Documents\Naija Explore for bu-cosc107\Media\jellofrice.png" width="300" height="300">
+                 <p>A well seasoned plate of jellof rice</p>
+               </li>
+             <br>   
+             <li>Egusi Soup
+                <img id="egusi"
+                 src="C:\Users\USER\Documents\Naija Explore for bu-cosc107\Media\Egusi.png" width="300" height="300">
+                 <p>A well seasoned plate of Egusi soup and eba</p>
+               </li>
+             <br>  
+              <li>Amala
+              <img id="amala" 
+                 src="C:\Users\USER\Documents\Naija Explore for bu-cosc107\Media\Amala.png" width="300" height="300">
+                 <p>A well seasoned plate of Amala</p>
+                </li>
+              <br>  
+              <li>Suya
+              <img id="suya"
+                 src="C:\Users\USER\Documents\Naija Explore for bu-cosc107\Media\Suya.png" width=300>
+                 <p>Suya</p>
+               </li>
+             <br>  
+              <li>Pounded Yam and Nsala soup
+             <img id="Pounded Yam and Nsala soup"
+                 src="C:\Users\USER\Documents\Naija Explore for bu-cosc107\Media\Pounded yam and nsala.png" width=300 height="300">
+                 <p>A well seasoned bowl of Pounded yam and Nsala soup</p>
+              </li>
+            </ol>
+
+
+        <label for="Delicacies">Choose your delicacy:</label>
+         
+         <select id="delicacies" onchange="goToFood()">
+         
+         <option value="">Select a delicacy-- </option>
+         <option value="jellof">Jellof Rice</option>
+         <option value="egusi"> Egusi Soup </option>
+         <option value="amala">Amala</option>
+         <option value="suya">Suya</option>
+         <option value="Pounded Yam and Nsala Soup">Pounded Yam and Nsala Soup</option>
+         </select>
+
+
+        <script>
+          function goToFood() {
+           
+         let food = document.getElementByid("delicacies").value;
+      
+         if(food !== ") {
+          document.getElementByid(food).scrollingtoview({
+          behaivor: "smooth",
+          block: "center"
+        });
+    }
+
+ }
+        </script>
+</section>
+
+        <hr>
+
+        <!-- SECTION 3: TOURIST ATTRACTIONS -->
+
+        <section id="attractions">
+
+            <h2>Tourist Attractions in Nigeria</h2>
+<p>
+                Explore some of the most fascinating natural
+                and historical destinations in Nigeria.
+            </p>
+
+            <h3>1. Olumo Rock</h3>
+
+            <img src="C:\Users\USER\Documents\Naija Explore for bu-cosc107\Media\Olumo.png"
+                 alt="Olumo Rock in Ogun State"
+                 width="300">
+
+            <p>
+                Olumo Rock is located in Abeokuta, Ogun State.
+                It served as a natural fortress during ancient times.
+            </p>
+
+            <h3>2. Zuma Rock</h3>
+
+            <img src="C:\Users\USER\Documents\Naija Explore for bu-cosc107\Media\Zuma.png"
+                 alt="Zuma Rock in Niger State"
+                 width="300">
+
+            <p>
+                Zuma Rock is a famous natural landmark located
+                in Niger State, close to Nigeria's capital, Abuja.
+            </p>
+
+            <h3>3. Obudu Mountain Resort</h3>
+
+            <img src="C:\Users\USER\Documents\Naija Explore for bu-cosc107\Media\Obudu.png"
+                 alt="Obudu Mountain Resort"
+                 width="300">
+
+            <p>
+                Obudu Mountain Resort is located in Cross River State.
+                It is known for its cool climate and beautiful
+                mountain scenery.
+            </p>
+
+            <h3>4. Yankari Game Reserve</h3>
+
+            <img src="C:\Users\USER\Documents\Naija Explore for bu-cosc107\Media\Yankari.png"
+                 alt="Yankari Game Reserve"
+                 width="300">
+
+            <p>
+                Yankari Game Reserve is located in Bauchi State.
+                It is known for its wildlife and natural attractions.
+            </p>
+
+            <h3>5. Lekki Conservation Centre</h3>
+
+            <img src="C:\Users\USER\Documents\Naija Explore for bu-cosc107\Media\Lekkicoversation.png"
+                 alt="Lekki Conservation Centre"
+                 width="300">
+
+            <p>
+                Lekki Conservation Centre is located in Lagos State.
+                It is famous for its nature trails and canopy walkway.
+            </p>
+
+            <h3>6. Erin Ijesha Waterfalls</h3>
+
+            <img src="C:\Users\USER\Documents\Naija Explore for bu-cosc107\Media\Erin ijesha waterfalls.png"
+                 alt="Erin Ijesha Waterfalls"
+                 width="300">
+
+            <p>
+                Erin Ijesha Waterfalls, also known as Olumirin
+                Waterfalls, is located in Osun State.
+            </p>
+
+        </section>
+
+        <hr>
+
+        <!-- SECTION 4: NIGERIAN STATES -->
+
+        <section id="states">
+
+            <h2>Discover Nigerian States</h2>
+
+            <p>
+                Nigeria has 36 states and the Federal Capital Territory.
+                Each state has its own history, culture and attractions.
+            </p>
+
+            <h3>Selected Nigerian States and Their Capitals</h3>
+
+            <table border="2" cellpadding="20">
+
+                <tr>
+                    <th>State</th>
+                    <th>Capital</th>
+                    <th>Popular Attraction</th>
+                </tr>
+
+                <tr>
+                    <td>Lagos</td>
+                    <td>Ikeja</td>
+                    <td>Lekki Conservation Centre</td>
+                </tr>
+
+                <tr>
+                    <td>Ogun</td>
+                    <td>Abeokuta</td>
+                    <td>Olumo Rock</td>
+                </tr>
+
+                <tr>
+                    <td>Cross River</td>
+                    <td>Calabar</td>
+                    <td>Obudu Mountain Resort</td>
+                </tr>
+
+                <tr>
+                    <td>Bauchi</td>
+                    <td>Bauchi</td>
+                    <td>Yankari Game Reserve</td>
+                </tr>
+
+                <tr>
+                    <td>Osun</td>
+                    <td>Osogbo</td>
+                    <td>Erin Ijesha Waterfalls</td>
+                </tr>
+
+                <tr>
+                    <td>Niger</td>
+                    <td>Minna</td>
+                    <td>Zuma Rock</td>
+                </tr>
+
+            </table>
+
+            <h3>Map of Nigeria</h3>
+
+            <img src="C:\Users\USER\Documents\Naija Explore for bu-cosc107\Media\Map.png"
+                 alt="Map showing Nigerian states"
+                 width="500">
+
+        </section>
+
+        <hr>
+
+        <!-- SECTION 5: PHOTO GALLERY -->
+<section id="gallery">
+
+            <h2>NaijaExplore Photo Gallery</h2>
+
+            <p>
+                Take a look at some beautiful scenes,
+                cultural events and landmarks across Nigeria.
+            </p>
+
+            <figure>
+
+                <img src="C:\Users\USER\Documents\Naija Explore for bu-cosc107\Media\scene 1.png"
+                     alt="Nigerian landscape"
+                     width="350">
+
+                <figcaption>Beautiful Nigerian Landscape</figcaption>
+
+            </figure>
+
+            <figure>
+
+                <img src="C:\Users\USER\Documents\Naija Explore for bu-cosc107\Media\festival.png"
+                     alt="Nigerian cultural festival"
+                     width="350">
+
+                <figcaption>Nigerian Cultural Festival</figcaption>
+
+            </figure>
+
+            <figure>
+
+                <img src="C:\Users\USER\Documents\Naija Explore for bu-cosc107\Media\Pounded yam and nsala.png"
+                     alt="Traditional Nigerian food"
+                     width="350">
+
+                <figcaption>Traditional Nigerian Food</figcaption>
+
+            </figure>
+
+            <figure>
+
+                <img src="C:\Users\USER\Documents\Naija Explore for bu-cosc107\Media\igboattire.png"
+                     alt="Nigerian traditional attire"
+                     width="350">
+
+                <figcaption>Nigerian Traditional Attire</figcaption>
+
+            </figure>
+
+            <figure>
+
+                <img src="C:\Users\USER\Documents\Naija Explore for bu-cosc107\Media\scene 1.png"
+                     alt="Nigerian waterfall"
+                     width="350">
+
+                <figcaption>Natural Waterfalls</figcaption>
+
+            </figure>
+
+            <figure>
+
+                <img src="C:\Users\USER\Documents\Naija Explore for bu-cosc107\Media\city.png"
+                     alt="Nigerian city"
+                     width="350">
+
+                <figcaption>Modern Nigerian Cities</figcaption>
+
+            </figure>
+
+        </section>
+
+         
+<!-- SECTION 6: TEAM MEMBERS -->
+
+<section id="Team members">
+
+    <h3>The team and our Mission</h3>
+
+    <p>
+        I and My team's mission is to promote Nigeria's tourism,culture and heritage to people around the world.
+    </p>
+
+    <table border="3" width="400">
+
+        <tr>
+            <th>S/N</th>
+            <th>NAMES</th>
+            <th>Course</th>
+            <th>MATRIC NO</th>
+        </tr>
+
+        <tr>
+            <td>1</td>
+            <td>Daniel Cruz Oputa</td>
+            <td>BU-Cosc107</td>
+            <td>26/0388</td>
+        </tr>
+
+        <tr>
+            <td>2</td>
+            <td>Okey-Okolie Chiagoziem</td>
+            <td>BU-Cosc107</td>
+            <td>26/0365</td>
+        </tr>
+
+        <tr>
+            <td>3</td>
+            <td>Jeremiah Daniel Chimzaram</td>
+            <td>BU-Cosc107</td>
+            <td>26/1812</td>
+        </tr>
+
+        <tr>
+            <td>4</td>
+            <td>Ifeanyi jeffery mukalsolu</td>
+            <td>BU-Cosc107</td>
+            <td>26/2715</td>
+        </tr>
+
+        <tr>
+            <td>5</td>
+            <td>Osonoki Victoria Adenike</td>
+            <td>BU-Cosc107</td>
+            <td>26/3122</td>
+        </tr>
+
+        <tr>
+            <td>6</td>
+            <td>Oputa Nnena Kendra</td>
+            <td>BU-Cosc107</td>
+            <td>26/0759</td>
+        </tr>
+
+        <tr>
+            <td>7</td>
+            <td>Onabajo Toluwalase</td>
+            <td>BU-COSC107</td>
+            <td>26/1873</td>
+        </tr>
+
+        <tr>
+            <td>8</td>
+            <td>Okoro Chijoke Chukwuma</td>
+            <td>BU-COSC107</td>
+            <td>26/2645</td>
+        </tr>
+
+        <tr>
+            <td>9</td>
+            <td>Mustapha Mariam Okikiola</td>
+            <td>BU-COSC107</td>
+            <td>26/0321</td>
+        </tr>
+
+        <tr>
+            <td>10</td>
+            <td>Savage Boluwatife Mary</td>
+            <td>BU-COSC107</td>
+            <td>26/0578</td>
+        </tr>
+
+        <tr>
+            <td>11</td>
+            <td>Oduwole Oluwatimilehin Christiana</td>
+            <td>BU-COSC107</td>
+            <td>26/2698</td>
+        </tr>
+
+    </table>
+
+</section>
+
+<hr>
+
+
+ <!-- SECTION 7: CONTACT -->
+
+        <section id="contact">
+
+            <h3>Contact NaijaExplore</h3>
+
+            <p>
+                Do you have questions, suggestions or information about interesting places in Nigeria?, Send us a message.
+            </p>
+
+            <form action="#" method="post">
+
+                <label for="name">Full Name:</label><br>
+
+                <input type="text"
+                       id="name"
+                       name="name"
+                       required>
+
+                <br><br>
+
+                <label for="email">Email Address:</label><br>
+
+                <input type="email"
+                       id="email"
+                       name="email"
+                       required>
+
+                <br><br>
+
+                <label for="subject">Subject:</label><br>
+
+                <input type="text"
+                       id="subject"
+                       name="subject">
+
+                <br><br>
+
+                <label for="message">Your Message:</label><br>
+
+                <textarea id="message"
+                          name="message"
+                          rows="6"
+                          cols="40"
+                          required></textarea>
+
+                <br><br>
+
+                <button type="submit">Send Message</button>
+
+            </form>
+          
+        </section>
+
+    </main>
+
+    <hr>
+
+    <!-- WEBSITE FOOTER -->
+
+    <footer style="text-align: center; padding: 20px 0;">
+
+        <p>&copy; 2026 NaijaExplore. All Rights Reserved.</p>
+        <p>Discover Nigeria, Experience Africa.</p>
+        <p><a href="#home">Back to Top</a></p>
+
+    </footer>
+
+</body>
+
+</html>
